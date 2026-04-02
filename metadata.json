@@ -1,0 +1,7 @@
+{
+  "name": "d3lmasalla 00",
+  "description": "An audio-reactive WebGL shader visualization that responds to sound from the microphone.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
